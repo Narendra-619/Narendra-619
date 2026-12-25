@@ -2,7 +2,7 @@
 
 # 👋 Hey, I'm Narendra Kumar
 
-### Full-Stack Developer | Cloud & DevOps Engineer | AI/ML Enthusiast
+### Cloud & DevOps Engineer | Full-Stack Developer | AI/ML Enthusiast
 
 Building applications. Deploying infrastructure. Exploring intelligent solutions.
 

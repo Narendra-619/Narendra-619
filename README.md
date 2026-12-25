@@ -2,7 +2,7 @@
 
 # 👋 Hey, I'm Narendra Kumar
 
-### Full-Stack Developer | Cloud & DevOps Enthusiast | AI Explorer
+### Full-Stack Developer | Cloud & DevOps Engineer | AI/ML Enthusiast
 
 Building applications. Deploying infrastructure. Exploring intelligent solutions.
 
@@ -16,15 +16,17 @@ Building applications. Deploying infrastructure. Exploring intelligent solutions
 
 ## 🚀 About Me
 
-I'm a Computer Science undergraduate passionate about building end-to-end applications and bringing them to life through cloud infrastructure and modern DevOps practices.
+I'm a Computer Science undergraduate focused on building
+end-to-end applications and deploying them using cloud
+infrastructure and modern DevOps practices.
 
-I enjoy working across the entire development lifecycle — from developing full-stack applications and integrating intelligent features to containerizing, deploying, automating, and managing applications on AWS.
+I work across the development lifecycle — from building
+full-stack applications and integrating intelligent features
+to containerizing, deploying, automating, and managing
+applications on AWS.
 
-- 💻 Building full-stack applications using the MERN stack.
-- ☁️ Deploying and managing applications using AWS and cloud-native technologies.
-- ⚙️ Exploring DevOps, CI/CD, Kubernetes, and Infrastructure as Code.
-- 🤖 Passionate about AI/ML and building intelligent applications.
-- 🌱 Always learning, building, and experimenting with new technologies.
+I'm also passionate about exploring AI/ML and building
+intelligent applications that solve real-world problems.
 
 ## 🛠️ Technologies & Tools
 

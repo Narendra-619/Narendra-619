@@ -63,7 +63,7 @@ A machine learning platform that predicts match outcomes and simulates tournamen
 
 `Python` `Machine Learning` `Streamlit` `Docker` `AWS` `Kubernetes` `Jenkins`
 
-[Project Website](https://fifa-wc-predictor.carrd.co/)
+[Live Demo](https://fifa-wc-predictor.carrd.co/)
 
 ### [HireLens: AI-Powered Recruitment Platform](https://github.com/Narendra-619/Resume-Screener)
 
@@ -119,8 +119,7 @@ A platform that streamlines resume screening and candidate evaluation.
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Narendra-619&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub statistics" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Narendra-619&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages" />
+
 
 <img width="65%" src="https://streak-stats.demolab.com?user=Narendra-619&theme=tokyonight&hide_border=true" alt="GitHub streak" />
 

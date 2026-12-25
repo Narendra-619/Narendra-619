@@ -124,8 +124,8 @@ An AI-powered recruitment platform designed to streamline resume screening and c
 
 ## 🏆 Achievements & Certifications
 
-- 🥇 **Hackathon Finalist** – Secured a Top 6 position among 35+ teams at a hackathon organized by Miracle Software Systems.
-- 📜 **NPTEL Certification** – Virtual Reality.
+- 🥇 **Hackathon Finalist** – Secured a Top 6 position among 75+ teams at a hackathon organized by Miracle Software Systems.
+- 📜 **NPTEL Certification** – Virtual Reality, Introduction to Internet of Things.
 - 📜 **Elements of AI** – Completed the Elements of AI course.
 
 ---

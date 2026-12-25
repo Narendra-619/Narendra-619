@@ -16,17 +16,11 @@ Building applications. Deploying infrastructure. Exploring intelligent solutions
 
 ## 🚀 About Me
 
-I'm a Computer Science undergraduate focused on building
-end-to-end applications and deploying them using cloud
-infrastructure and modern DevOps practices.
+I'm a Computer Science undergraduate focused on building end-to-end applications and deploying them using cloud infrastructure and modern DevOps practices.
 
-I work across the development lifecycle — from building
-full-stack applications and integrating intelligent features
-to containerizing, deploying, automating, and managing
-applications on AWS.
+I work across the development lifecycle — from building full-stack applications and integrating intelligent features to containerizing, deploying, automating, and managing applications on AWS.
 
-I'm also passionate about exploring AI/ML and building
-intelligent applications that solve real-world problems.
+Cloud and DevOps are my primary areas of focus, while I'm also passionate about exploring AI/ML and building intelligent applications that solve real-world problems.
 
 ## 🛠️ Technologies & Tools
 
@@ -36,7 +30,7 @@ intelligent applications that solve real-world problems.
 <img src="https://skillicons.dev/icons?i=python,js,c,java" />
 
 ### Frontend & Backend
-<img src="https://skillicons.dev/icons?i=react,nodejs,express,html,css,tailwind" />
+<img src="https://skillicons.dev/icons?i=react,nodejs,express,html,css,tailwind,fastapi" />
 
 ### Databases
 <img src="https://skillicons.dev/icons?i=mongodb,mysql,postgres,supabase" />
@@ -44,8 +38,8 @@ intelligent applications that solve real-world problems.
 ### Cloud & DevOps
 <img src="https://skillicons.dev/icons?i=aws,docker,kubernetes,jenkins,terraform,githubactions,linux,nginx" />
 
-### AI & Development Tools
-<img src="https://skillicons.dev/icons?i=python,fastapi,git,github,vscode" />
+### Monitoring & Development Tools
+<img src="https://skillicons.dev/icons?i=prometheus,grafana,git,github,vscode,postman" />
 
 </div>
 
@@ -64,6 +58,10 @@ A full-stack social networking platform featuring real-time communication and in
 
 **Technologies:** React · Node.js · Express · MongoDB · Socket.IO · Docker · AWS EKS · Terraform · Jenkins · ArgoCD
 
+🌐 **Live Demo:** [socialapp-kura.vercel.app](https://socialapp-kura.vercel.app)
+
+---
+
 ### 2. [FIFA WC 2026 Predictor](https://github.com/Narendra-619/FIFA-WC-2026)
 
 An ML-powered football prediction platform designed to predict FIFA World Cup match outcomes and simulate tournament progression.
@@ -75,6 +73,10 @@ An ML-powered football prediction platform designed to predict FIFA World Cup ma
 
 **Technologies:** Python · Machine Learning · Streamlit · Docker · AWS · Kubernetes · Jenkins
 
+🌐 **Project Website:** [fifa-wc-predictor.carrd.co](https://fifa-wc-predictor.carrd.co/)
+
+---
+
 ### 3. [HireLens – AI-Powered Recruitment Platform](https://github.com/Narendra-619/Resume-Screener)
 
 An AI-powered recruitment platform designed to streamline resume screening and candidate evaluation through intelligent assessments.
@@ -85,6 +87,8 @@ An AI-powered recruitment platform designed to streamline resume screening and c
 - Developed candidate evaluation and screening workflows.
 
 **Technologies:** React · Vite · Python · FastAPI · Supabase · Gemini API
+
+🌐 **Live Demo:** [HireLens Application](https://resume-screener-resume-screener-rea.vercel.app)
 
 ---
 
@@ -115,6 +119,14 @@ An AI-powered recruitment platform designed to streamline resume screening and c
 <img src="https://skillicons.dev/icons?i=prometheus,grafana" />
 
 </div>
+
+---
+
+## 🏆 Achievements & Certifications
+
+- 🥇 **Hackathon Finalist** – Secured a Top 6 position among 35+ teams at a hackathon organized by Miracle Software Systems.
+- 📜 **NPTEL Certification** – Virtual Reality.
+- 📜 **Elements of AI** – Completed the Elements of AI course.
 
 ---
 
@@ -151,8 +163,6 @@ I'm always interested in connecting with developers, collaborating on projects, 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Narendra_Kumar-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/narendra-kumar-kura-8589a0298/)
 
 [![Email](https://img.shields.io/badge/Gmail-kknarendra619%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:kknarendra619@gmail.com)
-
-<br/>
 
 ### 💡 Build. Deploy. Automate. Innovate.
 

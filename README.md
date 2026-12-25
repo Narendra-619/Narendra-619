@@ -1,90 +1,157 @@
-# Hey, I'm Narendra Kumar 👋
+ <div align="center">
+
+# 👋 Hey, I'm Narendra Kumar
 
 ### Full-Stack Developer | Cloud & DevOps Enthusiast | AI Explorer
 
-I'm a Computer Science undergraduate who enjoys building end-to-end applications, deploying them on cloud infrastructure, and exploring AI to create smarter solutions.
+Building applications. Deploying infrastructure. Exploring intelligent solutions.
 
-I focus on combining **Full-Stack Development, Cloud Computing, and DevOps** to build, deploy, automate, and scale real-world applications.
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/narendra-kumar-kura-8589a0298/)
+[![Gmail](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:kknarendra619@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-Narendra--619-181717?style=for-the-badge&logo=github)](https://github.com/Narendra-619)
 
-- 🔭 Building full-stack applications using the MERN stack.
-- ☁️ Exploring AWS, Kubernetes, Docker, CI/CD, and Infrastructure as Code.
+</div>
+
+---
+
+## 🚀 About Me
+
+I'm a Computer Science undergraduate passionate about building end-to-end applications and bringing them to life through cloud infrastructure and modern DevOps practices.
+
+I enjoy working across the entire development lifecycle — from developing full-stack applications and integrating intelligent features to containerizing, deploying, automating, and managing applications on AWS.
+
+- 💻 Building full-stack applications using the MERN stack.
+- ☁️ Deploying and managing applications using AWS and cloud-native technologies.
+- ⚙️ Exploring DevOps, CI/CD, Kubernetes, and Infrastructure as Code.
 - 🤖 Passionate about AI/ML and building intelligent applications.
-- 🌱 Continuously learning and experimenting with emerging technologies.
+- 🌱 Always learning, building, and experimenting with new technologies.
 
----
+## 🛠️ Technologies & Tools
 
-### 🛠️ Tech Stack
+<div align="center">
 
-**Languages**
+### Languages
+<img src="https://skillicons.dev/icons?i=python,js,c,java" />
 
-Python · JavaScript · C · Java
+### Frontend & Backend
+<img src="https://skillicons.dev/icons?i=react,nodejs,express,html,css,tailwind" />
 
-**Frontend & Backend**
+### Databases
+<img src="https://skillicons.dev/icons?i=mongodb,mysql,postgres,supabase" />
 
-React.js · Node.js · Express.js · HTML5 · CSS3 · Tailwind CSS · REST APIs
+### Cloud & DevOps
+<img src="https://skillicons.dev/icons?i=aws,docker,kubernetes,jenkins,terraform,githubactions,linux,nginx" />
 
-**Databases**
+### AI & Development Tools
+<img src="https://skillicons.dev/icons?i=python,fastapi,git,github,vscode" />
 
-MongoDB · MySQL · PostgreSQL · Supabase
+</div>
 
-**Cloud & DevOps**
+## 🌟 Featured Projects
 
-AWS · Docker · Kubernetes · Jenkins · Terraform · GitHub Actions · ArgoCD · Linux · Nginx
+### 1. [Nexora – Social Networking Platform](https://github.com/Narendra-619/Nexora)
 
-**AI & Machine Learning**
+A full-stack social networking platform featuring real-time communication and interactive social experiences.
 
-Machine Learning · Gemini API · AI-powered applications · Streamlit
+- Developed using the MERN stack with real-time capabilities through Socket.IO.
+- Implemented messaging and social networking features.
+- Containerized application services using Docker.
+- Deployed on AWS EKS using Kubernetes.
+- Automated infrastructure provisioning using Terraform.
+- Implemented CI/CD with Jenkins and ArgoCD.
 
----
+**Technologies:** React · Node.js · Express · MongoDB · Socket.IO · Docker · AWS EKS · Terraform · Jenkins · ArgoCD
 
-### 🚀 Featured Projects
+### 2. [FIFA WC 2026 Predictor](https://github.com/Narendra-619/FIFA-WC-2026)
 
-#### 1. Nexora – Social Networking Platform
-A full-stack social networking application featuring real-time communication and interactive social features.
-
-- Built using the MERN stack and Socket.IO.
-- Implemented real-time messaging and social interactions.
-- Containerized and deployed using AWS EKS.
-- Implemented infrastructure automation using Terraform and CI/CD using Jenkins and ArgoCD.
-
-**Tech:** React · Node.js · Express · MongoDB · Socket.IO · Docker · AWS EKS · Terraform · Jenkins
-
-#### 2. FIFA World Cup 2026 Predictor
-An ML-powered football prediction platform designed to predict match outcomes and simulate tournament progression.
+An ML-powered football prediction platform designed to predict FIFA World Cup match outcomes and simulate tournament progression.
 
 - Achieved 68.3% prediction accuracy.
-- Developed prediction and tournament simulation functionality.
-- Containerized the application using Docker.
-- Built a cloud deployment architecture using AWS EKS, S3, and DynamoDB.
+- Developed machine learning-based match prediction functionality.
+- Built a containerized application using Docker.
+- Leveraged AWS infrastructure for deployment and scalability.
 
-**Tech:** Python · Machine Learning · Streamlit · Docker · AWS · Kubernetes · Jenkins
+**Technologies:** Python · Machine Learning · Streamlit · Docker · AWS · Kubernetes · Jenkins
 
-#### 3. AI Resume Screener
-An AI-powered recruitment platform designed to streamline candidate evaluation and assessment.
+### 3. [HireLens – AI-Powered Recruitment Platform](https://github.com/Narendra-619/Resume-Screener)
+
+An AI-powered recruitment platform designed to streamline resume screening and candidate evaluation through intelligent assessments.
 
 - Developed a full-stack application using React and FastAPI.
-- Integrated AI-powered resume analysis using Gemini.
+- Integrated Gemini API for AI-powered resume analysis.
 - Used Supabase for backend data management.
-- Designed an intelligent candidate screening workflow.
+- Developed candidate evaluation and screening workflows.
 
-**Tech:** React · Vite · Python · FastAPI · Supabase · Gemini API
-
----
-
-### 📊 GitHub Statistics
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Narendra-619&show_icons=true&theme=tokyonight&hide_border=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Narendra-619&layout=compact&theme=tokyonight&hide_border=true)
+**Technologies:** React · Vite · Python · FastAPI · Supabase · Gemini API
 
 ---
 
-### 🤝 Connect With Me
+## ☁️ My Cloud & DevOps Workflow
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Narendra%20Kumar-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/narendra-kumar-kura-8589a0298/)
+<div align="center">
 
-[![Gmail](https://img.shields.io/badge/Email-Contact%20Me-red?style=for-the-badge&logo=gmail&logoColor=white)](mailto:kknarendra619@gmail.com)
+**BUILD**
+
+<img src="https://skillicons.dev/icons?i=react,nodejs,python" />
+
+⬇️
+
+**CONTAINERIZE & AUTOMATE**
+
+<img src="https://skillicons.dev/icons?i=docker,jenkins,githubactions" />
+
+⬇️
+
+**DEPLOY & MANAGE**
+
+<img src="https://skillicons.dev/icons?i=aws,kubernetes,terraform,ansible" />
+
+⬇️
+
+**MONITOR & OBSERVE**
+
+<img src="https://skillicons.dev/icons?i=prometheus,grafana" />
+
+</div>
 
 ---
 
-*Build. Deploy. Automate. Innovate.* 🚀
+## 📊 GitHub Statistics
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=Narendra-619&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
+
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Narendra-619&layout=compact&theme=tokyonight&hide_border=true" />
+
+<img width="65%" src="https://streak-stats.demolab.com?user=Narendra-619&theme=tokyonight&hide_border=true" />
+
+</div>
+
+---
+
+## 🐍 Contribution Activity
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/Narendra-619/Narendra-619/output/github-contribution-grid-snake-dark.svg" alt="GitHub contribution snake animation" />
+
+</div>
+
+---
+
+## 🤝 Let's Connect
+
+<div align="center">
+
+I'm always interested in connecting with developers, collaborating on projects, and exploring new opportunities.
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Narendra_Kumar-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/narendra-kumar-kura-8589a0298/)
+
+[![Email](https://img.shields.io/badge/Gmail-kknarendra619%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:kknarendra619@gmail.com)
+
+<br/>
+
+### 💡 Build. Deploy. Automate. Innovate.
+
+</div>
